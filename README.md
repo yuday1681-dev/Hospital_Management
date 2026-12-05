@@ -393,7 +393,7 @@ Potential enhancements for the project include:
 - Introducing authentication and role-based authorization.
 - Adding automated unit and integration tests.
 
-Author-uday kumar
+
 
 **Uday Kumar**
 
